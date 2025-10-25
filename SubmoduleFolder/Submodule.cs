@@ -1,6 +1,6 @@
-namespace SubmoduleNamespace;
+namespace SubmoduleNamespace {
 
-public class Submodule {
-    public void DoSubmodule() {
+    public class Submodule {
+        public void DoSubmodule() { }
     }
 }
