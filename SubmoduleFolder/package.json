@@ -1,0 +1,12 @@
+{
+  "name": "com.am.testpackage",
+  "version": "1.0.0",
+  "description": "Test package description.",
+  "displayName": "Test package name",
+  "unity": "2020.3",
+  "dependencies": {
+  },
+  "author": {
+    "name": "am"
+  }
+}
